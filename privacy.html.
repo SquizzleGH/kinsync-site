@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101014">
+  <title>Privacy | KinSync</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #101014;
+      color: #f3f0f7;
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      width: min(700px, 90%);
+      margin: 0 auto;
+      padding: 70px 0;
+    }
+    h1 { font-size: 42px; letter-spacing: -1px; }
+    h2 { margin-top: 35px; font-size: 21px; }
+    p { color: #bcb8c5; }
+    a { color: #c39af7; }
+    .tag {
+      color: #c39af7;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">KinSync</div>
+    <h1>Privacy information</h1>
+    <p>Last updated: December 2026</p>
+
+    <h2>About this website</h2>
+    <p>
+      This is an informational website for KinSync, an independent
+      experimental project exploring an integration between
+      Kindroid and Lovense.
+    </p>
+
+    <h2>Information collection</h2>
+    <p>
+      This website does not provide user accounts, registration,
+      or device-control functionality. It does not intentionally
+      collect personal information through its pages.
+    </p>
+
+    <h2>Future functionality</h2>
+    <p>
+      If live integration features are introduced, this policy
+      will be updated to explain what information is processed,
+      why it is needed, how it is stored, and how users can
+      exercise control over it.
+    </p>
+
+    <h2>Third-party services</h2>
+    <p>
+      KinSync is independent and is not affiliated with or
+      endorsed by Kindroid or Lovense. Their respective services
+      are governed by their own privacy policies.
+    </p>
+
+    <p><a href="index.html">← Back to KinSync</a></p>
+  </main>
+</body>
+</html>
